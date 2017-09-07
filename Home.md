@@ -4,7 +4,7 @@ This is an interim experimental working solution, while other more sophisticated
 Using Django and Python2, SearchBox provides a web interface to search a Solr index, as well as - for admin users - to bulk scan documents into that index.
 It uses Solr's built-in integration with the Tika extraction engine to allow auto-extraction of a folder of documents, but can also used to search an index built with the [ICIJ extract](https://github.com/ICIJ/extract) project. The aim is to fully converge the extraction with this project.
 
-There are many other perhaps betterways to to achieve this task, e.g. with Blacklight, with  OCCRP or NewYorkTimes. The aim here is to keep things as simple as possible -- and deliver a solution 'out of the box' 
+There are many other perhaps ways to achieve this task, e.g. by using Blacklight, the OCCRP's Aleph or New York Times's Stevedore. The aim here is to keep things as simple as possible -- and deliver a solution 'out of the box' 
 
 SECURITY NOTE: any web interface installed on a public-facing server will need to be appropriately secured. Such security is necessary layer over this project.
 
