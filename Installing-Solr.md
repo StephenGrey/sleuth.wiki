@@ -31,10 +31,10 @@ The simplest way is to copy an existing pre-configured core, and then populate i
 Alternatively, to create a new solr core that will function with SearchBox:  
   
 create a blank core called 'corename'  
-**./bin/solr create -c corename**  
+**/bin/solr create -c corename**  
   
-in the installation folder, find the 'conf' folder where the core is configured: 
-**cd ../server/solr/corename/conf**
+in the installation folder, find the 'conf' folder where the core is configured:  
+**cd ../server/solr/corename/conf**  
 
 modify solrconfig.xml (e.g. with texteditor nano solrconfig.xml
 find the section that configures the extract engine (search for 'solr.extraction.ExtractingRequestHandler' )
