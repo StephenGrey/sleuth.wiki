@@ -35,6 +35,7 @@ example settings to use in 'usersettings.config.example' (loaded by default if u
 INSTALL AND CONFIGURE A SOLR core
 use solr api to modify solr schema to modify field settings  
 update usersettings.config with details of solr core, including url and relevant field names  
+See <https://github.com/StephenGrey/searchbox/wiki/Installing-Solr>
 
 TEST RUN
 within virtual environment, navigate to wwwsearch  
