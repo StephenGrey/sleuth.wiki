@@ -51,26 +51,28 @@ and modify to make extraction engine copy all extracted content to field 'tika_c
      </requestHandler>  
 ```
 in the Solr web interface, modify the schema of your core by adding additional fields, beginning with
-tika_content (tick uptions to store, but not index, field-type 'text-general')
-
-other fields to add:
-stream_size  stored/indexed/TrieLongField
-tika_metadata_content_length stored/indexed/TrieLongField
-last_modified stored/indexed/TrieDateField
-tika_metadata_last_modified stored/indexed/TrieDateField
-
-add 2 copyfields:
-FROM: stream_size
-TO: tika_metadata_content_length
-From: last_modified
-tika_metadata_last_modified
-
-This should be enough for the schema to function with extract.
-Some other fields can be added for smooth extract from some documents which generate different variable types and try to add to same field; (switch these fields to strings to overcome these errors)
-e.g. add the following as string fields:
-tiff_bitspersample
-media_white_point
-tika_metadata_media_white_point
-media_black_point
+tika_content (tick uptions to store, but not index, field-type 'text-general')  
+  
+other fields to add:  
+stream_size  stored/indexed/TrieLongField  
+tika_metadata_content_length stored/indexed/TrieLongField  
+last_modified stored/indexed/TrieDateField  
+tika_metadata_last_modified stored/indexed/TrieDateField  
+  
+add 2 copyfields:  
+FROM: stream_size  
+TO: tika_metadata_content_length  
+From: last_modified  
+tika_metadata_last_modified  
+  
+This should be enough for the schema to function with extract.  
+Some other fields can be added for smooth extract from some documents which generate different variable types and try to add to same field; (switch these fields to strings to overcome these errors)  
+e.g. add the following as string fields:  
+tiff_bitspersample  
+media_white_point  
+tika_metadata_media_white_point  
+media_black_point  
 
 Remember to restart the Solr server after altering any of the configuration.
+**bin/solr restart  **
+
