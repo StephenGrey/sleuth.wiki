@@ -1,5 +1,6 @@
-INSTALL AND CONFIGURE A SOLR core use solr api to modify solr schema to modify field settings
-update usersettings.config with details of solr core, including url and relevant field names  
+INSTALL AND CONFIGURE A SOLR core  
+using solr's inbuilt web interface to modify your index's structure ('schema') to make appropriate field settings  
+then update **usersettings.config** with details of the solr core, if they override the defaults set in **solrdefaults.config**
 
 **INSTALLATION**  
 Solr runs on Java, so first check that Java is installed.
