@@ -13,17 +13,25 @@ At command line, check it is functioning:
 Download Solr, available from Apache http://lucene.apache.org/solr/
 simple install instructions:  
 https://lucene.apache.org/solr/guide/6_6/installing-solr.html  
+(download a .tgz file (Mac/Linux) or .zip (Windows)
+Unpack this archive file into an installation folder (e.g. home directory)
 
 simple instructions to launch the server:
 https://lucene.apache.org/solr/guide/6_6/running-solr.html
-(Typically: navigate to the folder where you've installed solr, then type
+(Typically: navigate to the installation folder where you've put solr, then type
 **bin/solr start**  
 The response should be something like:  
 _Started Solr server on port 8983 (pid=60762). Happy searching!_  
   
 Check solr is operating and configure solr by connecting to solr web interface:  
-http://localhost:8983/solr/#/  
-  
+http://localhost:8983/solr/#/
+
+Note your this SOLRURL to connect to your solr installation, in this case:  
+_http://localhost:8983/solr/ _
+
+(You need this to configure SearchBox.) 
+
+
 **CREATE A SOLR CORE (INDEX)**  
 To get up and running, you will need a properly-configured Solr index, known as a core.  
 The simplest way is to copy an existing pre-configured core, and then populate it with documents. Solr cores can be cloned simply by copying the contents into solr's data folders and restarting the solr index ( **bin/solr restart** ). The new core should be automatically recognised.  
