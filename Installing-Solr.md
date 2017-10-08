@@ -37,16 +37,17 @@ in the installation folder, find the 'conf' folder where the core is configured:
 **cd ../server/solr/corename/conf**
 
 modify solrconfig.xml (e.g. with texteditor nano solrconfig.xml
-find this section and modify to make extraction engine copy all extracted content to field 'tika_content'
-  
-**  <requestHandler name="/update/extract"**  
-                  **startup="lazy"**  
-                  **class="solr.extraction.ExtractingRequestHandler" >**  
-    **<lst name="defaults">**   
-      **<str name="lowernames">true</str>**  
-      **<str name="fmap.meta">ignored_</str>**  
-      **<str name="fmap.content">_tika_content_</str>**  
-      **<str name="_captureAttr">true_</str>**  
-    **</lst>**  
-  **</requestHandler>**  
+find the section that configures the extract engine (search for 'solr.extraction.ExtractingRequestHandler' )
+and modify to make extraction engine copy all extracted content to field 'tika_content'
+
+class="solr.extraction.ExtractingRequestHandler" >  
+    <lst name="defaults">  
+      <str name="lowernames">true</str>  
+      <str name="fmap.meta">ignored_</str>  
+      <str name="fmap.content">content</str>  
+      <str name="captureAttr">true</str>  
+    </lst>  
+  </requestHandler>  
+
+
 
