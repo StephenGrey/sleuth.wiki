@@ -49,9 +49,14 @@ Next we need to set up Solr. Solr requires Java version 1.8 or above. [It can be
 
 In Windows, solr needs to know where java is located; navigate to this folder: searchbox\solr\solr-7.2.0\bin
 Rename solr.in.cmd.original to solr.in.cmd and edit to include a link to the java home directory:
+
+
 `REM By default the script will use JAVA_HOME to determine which java`
+
 `REM to use, but you can set a specific path for Solr to use without`
+
 `REM affecting other Java applications on your server/workstation.`
+
 `**set SOLR_JAVA_HOME="C:\Program Files (x86)\Java\jre1.8.0_144**"`
 
 
