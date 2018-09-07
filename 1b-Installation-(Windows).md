@@ -72,9 +72,12 @@ To check it is running correctly go to http://localhost:8983/solr and you should
 Set up indexes
 
 To set up indexing, you can run a Quick Setup or Manual Setup
-For a **quick setup:**
+
+**Quick Setup:**
+
 (This will create a user, usergroups, and a sample index for you)
 use: 
+
 `python wwwsearch\manage.py setup`
 
 Now to run Searchbox:
